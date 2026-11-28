@@ -8,7 +8,7 @@ theme = "calepin"
 pdf = true
 default-language = "ru"
 
-search = "pagefind"
+# search = "pagefind"
 
 llms = false
 robots = false
@@ -35,7 +35,7 @@ content-dir = "."
 # aria-label = "Google Scholar"
 
 [[menus.social]]
-target = "https://github.com/Daniil-Chovgan/SAI_Lab_1"
+target = "https://github.com/Daniil-Chovgan/SAI_Lab_2"
 label = "{icon:github}"
 aria-label = "GitHub"
 
